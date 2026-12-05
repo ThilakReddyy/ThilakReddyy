@@ -4,6 +4,8 @@
 
 I build and operate web products, backend services, and native Android and iOS apps. My background in site reliability shapes how I design, deploy, and monitor the products I build.
 
+I also build AI applications, including LLM wrappers, and design evaluations for models and AI workflows. I use Claude and Codex in my development workflow.
+
 [Portfolio](https://thilakreddypothuganti.com/) · [Dhethi](https://dhethi.com/) · [LinkedIn](https://in.linkedin.com/in/thilakreddyy) · [Toptal Verified Expert](https://www.toptal.com/developers/resume/pothuganti-thilak-reddy) · [Email](mailto:thilakreddy@dhethi.com)
 
 ## What I'm building
